@@ -20,6 +20,7 @@
 | 4              | Detecting rain water       | Optical rain sensor     | Resistive rain sensor    | Optical rain sensor     | Resistive rain sensor   |
 
 **FUNCTION TREE**
+
 ![image](https://github.com/user-attachments/assets/30c634bc-e2ca-4068-a6aa-66120652b82b)
 
 
